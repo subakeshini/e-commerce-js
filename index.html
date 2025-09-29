@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Product</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            product: '#10B981',
+            sale: '#EF4444',
+            neutral: '#F9FAFB',
+          },
+          spacing: {
+            '128': '32rem',
+          },
+          fontFamily: {
+            title: ['Playfair Display', 'serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            '2xl': '1rem',
+          },
+          boxShadow: {
+            glow: '0 0 12px rgba(255, 165, 0, 0.5)',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-neutral font-body text-gray-900 p-8">
+
+
+  <!-- 🛍️ Header -->
+  <header class="bg-white shadow-md px-4 sm:px-8 py-4">
+    <div class="flex justify-between items-center max-w-7xl mx-auto">
+      <h1 class="text-product font-title text-2xl font-bold">ShopSmart</h1>
+      <nav class="hidden sm:flex space-x-6">
+        <a href="#" class="text-gray-700 hover:text-product">Home</a>
+        <a href="#" class="text-gray-700 hover:text-product">Products</a>
+        <a href="#" class="text-gray-700 hover:text-product">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <br>
+  <!-- 🧊 Product Card -->
+  <div class="bg-white p-8 rounded-2xl shadow-md max-w-sm mx-auto">
+    <img src="data:image/webp;base64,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" alt="Product" class="rounded-2xl w-full mb-4" />
+    <h2 class="font-title text-xl text-product mb-2">Elegant Lamp</h2>
+    <p class="text-gray-700 mb-4">Brighten your space with timeless style.</p>
+    <div class="flex justify-between items-center">
+      <span class="text-sale font-bold text-lg">$49.99</span>
+      <button class="bg-product text-white px-4 py-2 rounded-2xl shadow-glow hover:bg-green-700 transition">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+ <footer class="bg-product text-white py-12 text-center mt-20 rounded-2xl">
+    <p class="font-mono">&copy; 2025 ShopSmart. All rights reserved.</p>
+  </footer>
+</body>
+</html>
